@@ -38,8 +38,7 @@ export const TopBar = () => {
   const links = [
     { href: "/", label: "Home" },
     { href: "/about-us", label: "About Us" },
-    { href: "/news", label: "News" },
-    { href: "/reports", label: "Reports" },
+    { href: "/#achievements", label: "Achievements" },
   ];
 
   return (
@@ -82,7 +81,7 @@ export const TopBar = () => {
         </ul>
 
         <Link
-          href="/#contact-form"
+          href="/#contact-info"
           scroll={true}
           className={classNames(
             `button button--transparent ${styles.topBar__button}`,
@@ -90,7 +89,6 @@ export const TopBar = () => {
               [styles.topBar__button__menu]: showMenu,
             }
           )}
-          onClick={handleLinkClick}
         >
           <p>CONTACT US</p>
           <div className="icon icon--button icon--send icon--send--yellow"></div>

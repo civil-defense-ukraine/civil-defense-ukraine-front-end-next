@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
-import "./globals.scss";
+import './globals.scss';
 import { Figtree } from "next/font/google";
-import {
-  getInitialNews,
-  getInitialTeam,
-} from "@/components/features/getInitialData";
-import { StoreProvider } from "@/components/components/StoreProvider/StoreProvider";
+
 import { MenuClient } from "@/components/components/MenuManager/MenuClient";
+import { StoreProvider } from "@/components/components/StoreProvider/StoreProvider";
 
 export const metadata: Metadata = {
   title: "Civil Defense Ukraine",
@@ -30,12 +27,10 @@ export const metadata: Metadata = {
     type: "website",
   },
   icons: {
-    icon: "/favicon-96x96.png",  
+    icon: "/favicon-96x96.png",
     shortcut: "/favicon.ico",
   },
 };
-
-
 
 const figtree = Figtree({
   weight: ["400", "500", "600", "700"],
@@ -48,13 +43,13 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   // Fetch data server-side
-  const [news, team] = await Promise.all([getInitialNews(), getInitialTeam()]);
+  // const [news, team] = await Promise.all([getInitialNews(), getInitialTeam()]);
 
   // Passing fetched data to be preloaded in store
-  const preloadedState = {
-    news: { loading: false, error: "", news: news },
-    team: { loading: false, error: "", team: team },
-  };
+  // const preloadedState = {
+  //   news: { loading: false, error: "", news: news },
+  //   team: { loading: false, error: "", team: team },
+  // };
 
   return (
     <html
@@ -63,7 +58,7 @@ export default async function RootLayout({
     >
       <body className="page">
         <MenuClient>
-          <StoreProvider preloadedState={preloadedState}>
+          <StoreProvider preloadedState={{}}>
             <main>{children}</main>
           </StoreProvider>
         </MenuClient>

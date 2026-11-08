@@ -48,7 +48,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className={styles.footer}>
+    <footer id="contact-info" className={styles.footer}>
       <section className={styles.container}>
         <Link
           href="/"

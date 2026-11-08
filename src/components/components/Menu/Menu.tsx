@@ -71,26 +71,14 @@ export const Menu = () => {
         </li>
         <li className={styles.nav__item}>
           <Link
-            href="/news"
+            href="/#achievements"
             className={getLinkClass("/news")}
             onClick={(e) => {
               e.preventDefault();
-              linkClick("/news");
+              linkClick("/#achievements");
             }}
           >
-            News
-          </Link>
-        </li>
-        <li className={styles.nav__item}>
-          <Link
-            href="/reports"
-            className={getLinkClass("/reports")}
-            onClick={(e) => {
-              e.preventDefault();
-              linkClick("/reports");
-            }}
-          >
-            Reports
+            Achievements
           </Link>
         </li>
       </ul>

@@ -11,6 +11,7 @@ export const Achievements = () => {
 
   return (
     <section
+      id={'achievements'}
       ref={container}
       className={classNames(`${styles.container} hide--bottom ${styles.container__bgImg}`, {
         show: isVisible,

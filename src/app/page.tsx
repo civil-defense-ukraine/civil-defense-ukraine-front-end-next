@@ -3,9 +3,7 @@ import { Header } from "@/components/pages/Home/components/Header";
 import { AboutUs } from "@/components/pages/Home/components/AboutUs";
 import { Achievements } from "@/components/pages/Home/components/Achievements";
 import { WorkProcess } from "@/components/pages/Home/components/WorkProcess/WorkProcess";
-import { LatestNews } from "@/components/components/LatestNews";
 import { Donate } from "@/components/components/Donate";
-import { Form } from "@/components/components/Form";
 
 export default function Home() {
   return (<section className={styles.container}>
@@ -15,7 +13,7 @@ export default function Home() {
     {/* <ActiveDonation /> */}
     <WorkProcess />
     <Donate />
-    <LatestNews />
-    <Form />
+    {/* <LatestNews /> */}
+    {/* <Form /> */}
  </section>);
 }
